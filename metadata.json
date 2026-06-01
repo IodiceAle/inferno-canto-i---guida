@@ -1,0 +1,6 @@
+{
+  "name": "Inferno Canto I - Guida",
+  "description": "Una guida interattiva allo studio e all'analisi del primo canto dell'Inferno di Dante.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

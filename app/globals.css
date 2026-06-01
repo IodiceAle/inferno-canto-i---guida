@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-serif), ui-serif, Georgia, serif;
+  
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-accent-red: var(--accent-red);
+  --color-accent-red-light: var(--accent-red-light);
+  --color-border-color: var(--border-color);
+  --color-border-light: var(--border-light);
+}
+
+:root {
+  /* Light Theme (Parchment) */
+  --bg-primary: #F5F0E6;
+  --bg-secondary: #FDFBF7;
+  --text-primary: #2C241B;
+  --text-secondary: #40352A;
+  --text-muted: #7A6D5E;
+  --accent-red: #6B1E16;
+  --accent-red-light: #8B2E24;
+  --border-color: #D6CBB8;
+  --border-light: rgba(214, 203, 184, 0.4);
+}
+
+.dark {
+  /* Dark Theme (Inferno) */
+  --bg-primary: #120e0a;
+  --bg-secondary: #1a1510;
+  --text-primary: #E8DCC3;
+  --text-secondary: #D6CBB8;
+  --text-muted: #9B8C7A;
+  --accent-red: #A53023; /* Brighter red for contrast on dark */
+  --accent-red-light: #C44536;
+  --border-color: #40352A;
+  --border-light: rgba(64, 53, 42, 0.4);
+}
+
+/* Custom leather texture background for the book cover */
+.pattern-leather {
+  background-image:
+    radial-gradient(circle at 20% 35%, rgba(0, 0, 0, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 75% 44%, rgba(0, 0, 0, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 46% 80%, rgba(0, 0, 0, 0.12) 0%, transparent 40%);
+}
+
+/* Hide scrollbar for section chips overflow */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
